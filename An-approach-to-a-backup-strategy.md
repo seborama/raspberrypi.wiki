@@ -16,7 +16,7 @@ I wanted a solution that offers these features:
 - mountable image, to verify, browse or even restore files individually
 - restorable to any appropriate device - in particular my primary and spare SD cards are not the same brand and have different geometry
 
-I do not require differential or incremental backups.
+I do not require differential or incremental backups, after all this is a full partition clone.
 
 After an initial trial with `dump/restore`, I settled for `e2image` (my root partition is ext4 formatted). It produces a 1.7 GB file from the 30 GB root partition which compresses down to under 900MB with LZO.
 
