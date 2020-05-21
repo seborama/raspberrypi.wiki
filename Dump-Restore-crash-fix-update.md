@@ -22,6 +22,6 @@ The source code in `restore/xattr.c` has this comment:
 
 A small change to this file allowed me to compile `restore`, resolve the crash and restore my backup.
 
-Note that `dump` / `restore` is not actively maintained. I contacted [Stelian Pop](https://dump.sourceforge.io/), the last known maintainer who kindly indicated that he is no longer maintaining the code and a new maintainer has (had?) taken over. Since the change I made is trivial, an active maintainer would have already taken care of it. This indicates to me that raising an issue with a patch is unlikely to be taken action on.
+Note that `dump` / `restore` is not actively maintained. I contacted [Stelian Pop](https://dump.sourceforge.io/), the last known maintainer who kindly indicated that he is no longer maintaining the code and a new maintainer has (had?) taken over. I was not able to find further details or signs of maintenance.
 
-Should you face this issue, and for convenience only, I've checked in the amended version of `restore/xattr.c` in this repo, under [restore_fix](/seborama/raspberrypi/tree/master/restore_fix).
+Since the change I made is trivial, I'm sharing it here. Should you face this issue, and for convenience only, I've checked in the amended version of `restore/xattr.c` in this repo, under [restore_fix](/seborama/raspberrypi/tree/master/restore_fix).
