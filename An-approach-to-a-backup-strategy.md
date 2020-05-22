@@ -35,8 +35,7 @@ e4defrag "${IMAGE_FULL_FILENAME}"
 # shrink the backup's filesystem to minimise its size as much as possible
 resize2fs "${IMAGE_FULL_FILENAME}" -pM
 
-
-# compress the image, lzo is very fast to compress and expand the image
+# compress the image, lzo is very fast to compress and decompress the image
 # albeit compression is not as good as other compressors, it is massively faster
 # and it still shaves off almost 50% of the size of the backup file.
 lzop --delete "${IMAGE_FULL_FILENAME}"
