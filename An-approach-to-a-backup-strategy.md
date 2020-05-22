@@ -11,7 +11,7 @@ There is a plethora of tools and approaches, all with their own use-case, togeth
 I wanted a solution that offers these features:
 - transportable backup for peace of mind, sharing, etc.
 - performed entirely from the RPi4, remotely, without having to pop the SD cards, use another computer etc.
-- faithfully clones the contents including all attributes
+- faithfully clones the filesystem contents including all attributes
 - space-efficient
 - mountable image, to verify, browse or even restore files individually
 - restorable to any appropriate device - in particular my primary and spare SD cards are not the same brand and have different geometry
