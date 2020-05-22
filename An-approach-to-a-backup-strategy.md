@@ -24,6 +24,7 @@ On a high level, back-up steps are:
 ```bash
 # create backup:
 e2image -ra -f "${TARGET}" "${IMAGE_FULL_FILENAME}"
+
 # check and repair filesystem (resize2fs requires it):
 e2fsck -f -E fixes_only -t -t -v -y "${IMAGE_FULL_FILENAME}"
 
