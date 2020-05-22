@@ -18,7 +18,7 @@ I wanted a solution that offers these features:
 
 I do not require differential or incremental backups, after all this is a full OS partition clone.
 
-After an initial trial with `dump/restore`, I settled for `e2image` (my root partition is ext4 formatted). It produces a 1.7 GB file from the 30 GB root partition which compresses down to under 900MB with LZO.
+After an initial trial with `dump/restore`, I settled for `e2image` (my root partition is ext4 formatted). It produces a 1.7 GB file from the 30 GB root partition which compresses down to under 900MB with [LZO](https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Oberhumer) (for speed over compression).
 
 On a high level, back-up steps are:
 ```bash
