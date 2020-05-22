@@ -4,19 +4,19 @@ Things can go wrong and to avoid losing access to my files for longer than neces
 
 First, I installed raspbian on the primary 32 GB SD card. In this instance, I used the [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/). Your own ways will be just as good. The reason I chose the RPImager was to have a minimalist boot SD (i.e. `/boot` and `/` partitions only).
 
-The next step is to create a means of cloning the primary 32 GB SD card.
+The next step was to create a means of cloning the primary 32 GB SD card.
 
 There is a plethora of tools and approaches, all with their own use-case, together with their own pros and cons.
 
 I wanted a solution that offers these features:
-- trasportable backup for peace of mind, sharing, etc.
+- transportable backup for peace of mind, sharing, etc.
 - performed entirely from the RPi4, remotely, without having to pop the SD cards, use another computer etc.
 - faithfully clones the contents including all attributes
 - space-efficient
 - mountable image, to verify, browse or even restore files individually
 - restorable to any appropriate device - in particular my primary and spare SD cards are not the same brand and have different geometry
 
-I do not require differential or incremental backups, after all this is a full partition clone.
+I do not require differential or incremental backups, after all this is a full OS partition clone.
 
 After an initial trial with `dump/restore`, I settled for `e2image` (my root partition is ext4 formatted). It produces a 1.7 GB file from the 30 GB root partition which compresses down to under 900MB with LZO.
 
