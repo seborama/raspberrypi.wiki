@@ -2,7 +2,7 @@ I use my Raspberry Pi 4 as a home file server but I also tinker with it a little
 
 Things can go wrong and to avoid losing access to my files for longer than necessary, I bought a spare SD card and a USB adapter. The SD card is a clone from a backup of my main internal primary SD card.
 
-First, I installed raspbian on the spare 32 GB SD card. In this instance, I used the (Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/). Your own ways will be just as good. The reason I chose the RPImager was to have a minimalist boot SD (i.e. `/boot` and `/` partitions only).
+First, I installed raspbian on the spare 32 GB SD card. In this instance, I used the [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/). Your own ways will be just as good. The reason I chose the RPImager was to have a minimalist boot SD (i.e. `/boot` and `/` partitions only).
 
 The next step is to create a means of cloning the primary 32 GB SD card.
 
